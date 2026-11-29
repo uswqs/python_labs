@@ -45,8 +45,10 @@ def validate_student(rec) -> None:
     if not GROUP.fullmatch(group):
         raise ValueError("Неверная запись группы, должен быть например БИВТ-26-6-4")
 
-    if isinstance(gpa, bool) or not isinstance(gpa, (int, float)):
-        raise TypeError(f"Неверный тип GPA")
+    try:
+        gpa = float(gpa)
+    except ValueError:
+        raise ValueError(f"Неверный тип GPA")
     gpa = float(gpa)
     if not (0.0 <= gpa <= 5.0):
         raise ValueError("Неправильное значение: должно быть 0.0<=GPA<=5.0")
