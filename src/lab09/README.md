@@ -185,6 +185,9 @@ if __name__=="__main__":
     sys.exit(main())
 ```
 
+
+* Общий параметр --db с путём к хранилищу (по умолчанию data/lab09/students.csv)
+
 ### add 
 ![](https://github.com/uswqs/python_labs/blob/main/images/lab09/add_student_term.jpg?raw=true)
 ![](https://github.com/uswqs/python_labs/blob/main/images/lab09/add_student_csv.jpg?raw=true)
