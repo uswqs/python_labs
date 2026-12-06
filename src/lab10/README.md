@@ -134,7 +134,7 @@ ___
 ### Примеры выполнения функций 
 ![](https://github.com/uswqs/python_labs/blob/main/images/lab10/structures.jpg?raw=true)
 ___
-## Задание А: односвязный список (src/lab10/linked_list.py)
+## Задание B: односвязный список (src/lab10/linked_list.py)
 ### **Linked list**
     Связный список - это цепочка узлов (Node), где каждый хранит значение (value) и ссылку на следующий (next).
 
