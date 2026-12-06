@@ -4,11 +4,11 @@ class Node:
         self.next = next
 
 def ll_prepend(head: Node | None, value) -> Node:
-    """Добавить элемент в начало, вернуть голову"""
+    """Добавление элемента в начало, возвращает голову"""
     return Node(value, head)
 
 def ll_append(head: Node | None, value) -> Node:
-    """Добавить элемент в конец.
+    """Добавление элемента в конец.
     Возвращает голову (для пустого списка — новую)."""
     new_node = Node(value)
     if head is None: #список пуст, значит новый узе и есть голова
@@ -20,7 +20,7 @@ def ll_append(head: Node | None, value) -> Node:
     return head
 
 def ll_from_list(values: list) -> Node | None:
-    """Собрать список из обычного list. 
+    """Сборка списка из обычного list. 
     Если список пуст - None"""
     head = None
     for value in reversed(values):
@@ -28,7 +28,7 @@ def ll_from_list(values: list) -> Node | None:
     return head
 
 def ll_to_list(head: Node | None) -> list:
-    """Собрать значения узлов в обычный список"""
+    """Собирает значения узлов в обычный список"""
     values = []
     current = head
     while current is not None: 
@@ -37,7 +37,7 @@ def ll_to_list(head: Node | None) -> list:
     return values
 
 def ll_length(head: Node | None) -> int:
-    """Количество узлов, проходом от головы."""
+    """Счетчик количества узлов проходом от головы."""
     count = 0
     current = head
     while current is not None:
@@ -46,7 +46,7 @@ def ll_length(head: Node | None) -> int:
     return count
 
 def ll_insert(head: Node | None, idx: int, value) -> Node:
-    """Вставить элемент по индексу idx."""
+    """Вставка элемента по индексу idx."""
     if idx < 0:
         raise IndexError("Индекс вне диапазона, должен быть >= 0")
     if idx == 0:
@@ -66,7 +66,7 @@ def ll_insert(head: Node | None, idx: int, value) -> Node:
     return head
 
 def ll_remove(head: Node | None, value) -> Node | None:
-    """Удалить первое вхождение значения value.
+    """Удаление первого вхождения значения value.
     Если значения нет - ValueError"""
     if head is None:
         raise ValueError("Значение не найдено")
@@ -82,7 +82,7 @@ def ll_remove(head: Node | None, value) -> Node | None:
     return head
 
 def ll_reverse(head: Node | None) -> Node | None:
-    """Развернуть список на месте"""
+    """Разворот списка на месте"""
     if head is None:
         raise ValueError("Спиоск пуст")
     prev = None

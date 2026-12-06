@@ -5,44 +5,46 @@ def stack_push(st: list, item) -> None:
     st.append(item)
 
 def stack_pop(st: list):
-    """Снять верхний элемент стека и вернуть его.
+    """Снятие верхнего элемент стека и возвращение его.
     Если стек пуст - IndexError с объяснением ошибки"""
     if not st:
         raise IndexError("Стек пуст")
     return st.pop()
 
 def stack_peek(st: list):
-    """Вернуть верхний элемент без удаления.
+    """Возвращение верхнего элемента без удаления.
     Если стек пуст -  None"""
     if not st:
         return None
     return st[-1]
 
 def stack_is_empty(st: list) -> bool:
-    """Вернуть True, если стек пуст, иначе False."""
+    """Проверка стека на пустоту
+    Если стек пуст - True, иначе False."""
     return not st
 
 
 def queue_enqueue(q: deque, item) -> None:
-    """Добавить элемент в конец очереди."""
+    """Добавление элемента в конец очереди."""
     q.append(item)
 
 def queue_dequeue(q: deque):
-    """Возвращает элемент из начала очереди.
+    """Взятие и возвращение элемента из начала очереди.
     Если очередь пустая - IndexError с объяснением ошибки"""
     if not q:
         raise IndexError("Очередь пуста")
     return q.popleft()
 
 def queue_peek(q: deque):
-    """Вернуть первый элемент без удаления.
+    """Возвращение первого элемента без удаления.
     Если очередь пустая - None"""
     if not q:
         return None
     return q[0]
 
 def queue_is_empty(q: deque) -> bool:
-    """Вернуть True, если очередь пуста."""
+    """Проверка очереди на пустоту
+    Если очередь пуста - True, иначе False."""
     return not q
 
 def stack_is_balanced(s: str) -> bool:
